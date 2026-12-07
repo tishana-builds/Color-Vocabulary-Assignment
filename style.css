@@ -1,0 +1,31 @@
+/* Set each Spanish color title to its matching color. */
+#red {
+  color: red;
+}
+
+#blue {
+  color: blue;
+}
+
+#orange {
+  color: orange;
+}
+
+#green {
+  color: green;
+}
+
+#yellow {
+  color: yellow;
+}
+
+/* Make all color titles normal weight. */
+.color-title {
+  font-weight: normal;
+}
+
+/* Set every image to 200px by 200px. */
+img {
+  width: 200px;
+  height: 200px;
+}
